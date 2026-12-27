@@ -6,6 +6,7 @@ import { Icons } from '../icons';
 
 const TECHNOLOGIES_DATA = [
 	{ label: 'AWS', icon: Icons.aws },
+	{ label: 'Azure', icon: Icons.azure },
 	{ label: 'NestJS', icon: Icons.nestjs },
 	{ label: 'NodeJS', icon: Icons.nodejs },
 	{ label: 'Typescript', icon: Icons.ts },
@@ -15,6 +16,7 @@ const TECHNOLOGIES_DATA = [
 	{ label: 'ExpressJS', icon: Icons.express },
 	{ label: 'React', icon: Icons.react },
 	{ label: 'Redis', icon: Icons.redis },
+	{ label: 'Kafka', icon: Icons.kafka },
 	{ label: 'Elasticsearch', icon: Icons.elasticsearch },
 	{ label: 'Kubernetes', icon: Icons.kubernetes },
 	{ label: 'NGINX', icon: Icons.nginx },
