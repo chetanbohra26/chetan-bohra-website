@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react';
 import Introduction from './Introduction';
+import Experience from './Experience';
 import Projects from './Projects';
 import { Separator } from '../ui/separator';
 
@@ -26,6 +27,10 @@ const Content = () => {
 					Squareboat
 				</a>
 			</Label> */}
+
+			<Experience />
+
+			<Separator className='w-2/3 mx-auto my-8' />
 
 			<Projects />
 
