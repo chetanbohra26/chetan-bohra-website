@@ -16,9 +16,10 @@ const PROJECTS_DATA = [
 		description:
 			'An e-commerce platform designed for purchasing affordable electronics globally',
 		points: [
-			'Led the development of the entire system from the ground up',
+			'Architected the entire e-commerce platform and admin panel, and built the backend from scratch',
+			'Built product variants, an image library and inventory tracking, with Shiprocket integrated for warehousing',
+			'Integrated Stripe, PayPal, Affirm and Klarna payments, along with express checkout',
 			'Coordinated with the frontend and design teams to deliver a smooth user experience',
-			'Integrated multiple payment options, such as Stripe, PayPal, Affirm, and Klarna',
 		],
 		technologies: [
 			'NestJS',
@@ -29,29 +30,31 @@ const PROJECTS_DATA = [
 		],
 	},
 	{
-		title: 'Marketing Planner',
+		title: 'BrandNiti',
 		link: 'https://brandniti.drreddys.com',
 		role: 'Fullstack developer',
 		description:
 			"An internal tool for Dr. Reddy's brand managers to identify high-value doctors and plan marketing campaigns",
 		points: [
-			'Processed high-volume sales data (~10M/month) for insights',
-			'Identified high-value doctors for campaign tracking using various criteria',
+			'Built data ingestion jobs for over 10 million monthly sales records, along with prescription audit (RCPA), doctor and sales hierarchy data',
+			'Built a matching engine that finds doctors for each campaign using ranked criteria such as RCPA, speciality, quadrant and brand, relaxing lower-priority ones when there is no exact match',
 			'Developed campaign management and spend tracking across divisions',
 			'Built dashboards to measure the impact of marketing efforts',
+			'Strengthened application security with rate limiting, strict input validation and HTTP security headers such as CSP, and passed an independent penetration test (VAPT)',
 		],
 		technologies: ['NestJS', 'Postgres', 'Redis', 'React', 'Docker', 'AWS'],
 	},
 	{
-		title: 'OTT Platform (Confidential)',
-		link: '/',
+		title: 'SonyLIV',
+		link: 'https://www.sonyliv.com',
 		role: 'Backend developer',
 		description:
 			'A popular Indian content streaming platform used by millions',
 		points: [
-			'Designed and maintained clean APIs for multiple frontend teams',
-			'Integrated APIs with multiple partners for content and analytics',
-			'Led POCs and R&D for new features and optimizations',
+			'Worked on the middleware layer, providing one set of APIs to multiple frontend platforms',
+			'Integrated partner platforms for login, subscriptions, content and analytics',
+			'Built layout APIs that served content trays configured for each platform, enriched with data from a CMS',
+			'Led the upgrade from Node.js 10 to 18 and the adoption of OpenTelemetry for distributed tracing, from POC to production',
 			'Worked with user data to enhance personalization and engagement',
 		],
 		technologies: ['Node.js', 'Redis (Cache + DB)', 'AWS', 'OpenTelemetry'],
@@ -61,9 +64,11 @@ const PROJECTS_DATA = [
 		link: 'https://acadru.com',
 		role: 'Fullstack developer',
 		description:
-			'An Ed-Tech platform helping students prepare for their careers',
+			'An Ed-Tech platform offering learning articles and subscription-based mentoring for students',
 		points: [
 			'Designed and implemented core features across four codebases',
+			'Improved search using OpenSearch, with fuzzy matching and a custom-built synonym list to surface related topics',
+			'Developed the user hierarchy of students, mentors, super mentors and admins, with course assignment and one-to-one session scheduling',
 			'Optimized query performance for MySQL + Elasticsearch',
 			'Debugged regression issues and provided scalable fixes',
 		],
@@ -74,6 +79,7 @@ const PROJECTS_DATA = [
 			'React',
 			'AWS',
 			'Elasticsearch',
+			'OpenSearch',
 		],
 	},
 	{
@@ -84,7 +90,9 @@ const PROJECTS_DATA = [
 			'A real estate app for brokers and owners to manage and share properties',
 		points: [
 			'Led technical solutioning, mentoring, and code reviews',
-			'Developed dynamic forms using Backend For Frontend (BFF) architecture',
+			'Developed dynamic forms for each property type using Backend For Frontend (BFF) architecture',
+			'Developed broker teams, property sharing and an access request flow',
+			'Used Elasticsearch to search and filter properties',
 		],
 		technologies: [
 			'NestJS',
