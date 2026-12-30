@@ -43,12 +43,12 @@ const Experience = memo(() => {
 							aria-hidden='true'
 							className='absolute -left-[9px] top-1 h-4 w-4 rounded-full border-2 border-green-500 bg-zinc-950'
 						/>
-						<h3 className='text-xl font-semibold leading-6 tracking-tight'>
+						<h3 className='text-xl font-semibold leading-6 tracking-tight text-green-500'>
 							{job.position}
 						</h3>
 						<p className='mt-1 text-sm text-slate-400'>
 							<a
-								className='text-base font-semibold text-green-500 hover:text-lime-300'
+								className='text-base font-semibold text-white hover:text-lime-300'
 								href={job.link}
 								target='_blank'
 								rel='noreferrer'
