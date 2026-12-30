@@ -1,11 +1,4 @@
 import { memo } from 'react';
-import {
-	Card,
-	CardContent,
-	CardDescription,
-	CardHeader,
-	CardTitle,
-} from '../ui/card';
 import { Label } from '../ui/label';
 
 const EXPERIENCE_DATA = [
@@ -40,31 +33,38 @@ const Experience = memo(() => {
 				Professional Experience
 			</Label>
 
-			<div className='grid grid-cols-1 gap-4'>
+			<ol className='mx-2 border-l-2 border-slate-700'>
 				{EXPERIENCE_DATA.map((job) => (
-					<Card className='w-full flex flex-col' key={job.company}>
-						<CardHeader className='pb-2'>
-							<CardTitle>{job.position}</CardTitle>
+					<li
+						className='relative pl-6 sm:pl-8 pb-10 last:pb-0'
+						key={job.company}
+					>
+						<span
+							aria-hidden='true'
+							className='absolute -left-[9px] top-1 h-4 w-4 rounded-full border-2 border-green-500 bg-zinc-950'
+						/>
+						<h3 className='text-xl font-semibold leading-6 tracking-tight'>
+							{job.position}
+						</h3>
+						<p className='mt-1 text-sm text-slate-400'>
 							<a
-								className='w-fit font-semibold text-green-500 hover:text-lime-300'
+								className='text-base font-semibold text-green-500 hover:text-lime-300'
 								href={job.link}
 								target='_blank'
 								rel='noreferrer'
 							>
 								{job.company}
 							</a>
-							<CardDescription>{job.location}</CardDescription>
-						</CardHeader>
-						<CardContent>
-							<ol className='ml-6 list-decimal'>
-								{job.points.map((point) => (
-									<li key={point}>{point}</li>
-								))}
-							</ol>
-						</CardContent>
-					</Card>
+							, {job.location}
+						</p>
+						<ul className='mt-3 ml-4 list-disc space-y-1 marker:text-slate-500'>
+							{job.points.map((point) => (
+								<li key={point}>{point}</li>
+							))}
+						</ul>
+					</li>
 				))}
-			</div>
+			</ol>
 		</div>
 	);
 });
