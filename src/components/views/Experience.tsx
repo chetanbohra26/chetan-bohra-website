@@ -33,15 +33,20 @@ const Experience = memo(() => {
 				Professional Experience
 			</Label>
 
-			<ol className='mx-2 border-l-2 border-slate-700'>
+			<ol className='mx-2'>
 				{EXPERIENCE_DATA.map((job) => (
 					<li
-						className='relative pl-6 sm:pl-8 pb-10 last:pb-0'
+						className='group relative pl-6 sm:pl-8 pb-10 last:pb-0'
 						key={job.company}
 					>
+						{/* Joins this dot to the next one, so the last job has no line */}
 						<span
 							aria-hidden='true'
-							className='absolute -left-[9px] top-1 h-4 w-4 rounded-full border-2 border-green-500 bg-zinc-950'
+							className='absolute left-0 top-5 -bottom-1 w-0.5 bg-slate-700 group-last:hidden'
+						/>
+						<span
+							aria-hidden='true'
+							className='absolute -left-[7px] top-1 h-4 w-4 rounded-full border-2 border-green-500'
 						/>
 						<h3 className='text-xl font-semibold leading-6 tracking-tight text-green-500'>
 							{job.position}
