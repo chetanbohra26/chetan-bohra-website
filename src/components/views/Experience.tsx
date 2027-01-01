@@ -9,6 +9,7 @@ const EXPERIENCE_DATA = [
 		logo: squareboatLogo,
 		link: 'https://squareboat.com',
 		position: 'Senior Software Engineer (SDE 2)',
+		period: 'Jun 2023 - May 2025',
 		location: 'Gurugram',
 		points: [
 			'Led the development of GrayPorter, an e-commerce platform for electronics',
@@ -21,6 +22,7 @@ const EXPERIENCE_DATA = [
 		logo: tcsLogo,
 		link: 'https://www.tcs.com',
 		position: 'Systems Engineer',
+		period: 'Nov 2020 - Jun 2023',
 		location: 'Gurugram',
 		points: [
 			'Worked on the API layer of SonyLIV, an OTT platform with millions of users, using Node.js',
@@ -58,16 +60,16 @@ const Experience = memo(() => {
 						<h3 className='text-lg sm:text-xl font-semibold leading-6 tracking-tight text-green-500'>
 							{job.position}
 						</h3>
-						<p className='mt-1 text-sm text-slate-400'>
-							<a
-								className='text-base font-semibold text-white hover:text-lime-300'
-								href={job.link}
-								target='_blank'
-								rel='noreferrer'
-							>
-								{job.company}
-							</a>
-							, {job.location}
+						<a
+							className='mt-1 inline-block font-semibold text-white hover:text-lime-300'
+							href={job.link}
+							target='_blank'
+							rel='noreferrer'
+						>
+							{job.company}
+						</a>
+						<p className='text-sm text-slate-400'>
+							{job.period} | {job.location}
 						</p>
 						<ul className='mt-3 ml-4 list-disc space-y-1 marker:text-slate-500'>
 							{job.points.map((point) => (
