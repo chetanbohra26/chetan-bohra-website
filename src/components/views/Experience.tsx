@@ -13,7 +13,7 @@ const EXPERIENCE_DATA = [
 		location: 'Gurugram',
 		points: [
 			'Led the development of GrayPorter, an e-commerce platform for electronics',
-			'Built a doctor-matching engine and data ingestion for a pharmaceutical client, handling over 10 million sales records a month',
+			"Built a doctor-matching engine and data ingestion for Dr. Reddy's Laboratories, handling over 10 million sales records a month",
 			'Conducted interviews and code reviews, and guided co-workers in building solutions',
 		],
 	},
