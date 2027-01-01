@@ -23,7 +23,7 @@ const EXPERIENCE_DATA = [
 		link: 'https://www.tcs.com',
 		position: 'Systems Engineer',
 		period: 'Nov 2020 - Jun 2023',
-		location: 'Gurugram',
+		location: 'Remote',
 		points: [
 			'Worked on the API layer of SonyLIV, an OTT platform with millions of users, using Node.js',
 			"Led the platform's upgrade to Node.js 18 and its adoption of OpenTelemetry",
