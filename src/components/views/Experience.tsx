@@ -1,9 +1,12 @@
 import { memo } from 'react';
+import squareboatLogo from '@/assets/squareboat.svg';
+import tcsLogo from '@/assets/tcs.svg';
 import { Label } from '../ui/label';
 
 const EXPERIENCE_DATA = [
 	{
 		company: 'Squareboat',
+		logo: squareboatLogo,
 		link: 'https://squareboat.com',
 		position: 'Senior Software Engineer (SDE 2)',
 		location: 'Gurugram',
@@ -15,6 +18,7 @@ const EXPERIENCE_DATA = [
 	},
 	{
 		company: 'Tata Consultancy Services Limited',
+		logo: tcsLogo,
 		link: 'https://www.tcs.com',
 		position: 'Systems Engineer',
 		location: 'Gurugram',
@@ -33,22 +37,25 @@ const Experience = memo(() => {
 				Professional Experience
 			</Label>
 
-			<ol className='mx-2'>
+			<ol>
 				{EXPERIENCE_DATA.map((job) => (
 					<li
-						className='group relative pl-6 sm:pl-8 pb-10 last:pb-0'
+						className='group relative pl-17 sm:pl-19 pb-10 last:pb-0'
 						key={job.company}
 					>
-						{/* Joins this dot to the next one, so the last job has no line */}
+						{/* Joins this logo to the next one, so the last job has no line */}
 						<span
 							aria-hidden='true'
-							className='absolute left-0 top-5 -bottom-1 w-0.5 bg-slate-700 group-last:hidden'
+							className='absolute left-[27px] top-14 bottom-0 w-0.5 bg-slate-700 group-last:hidden'
 						/>
-						<span
-							aria-hidden='true'
-							className='absolute -left-[7px] top-1 h-4 w-4 rounded-full border-2 border-green-500'
-						/>
-						<h3 className='text-xl font-semibold leading-6 tracking-tight text-green-500'>
+						<span className='absolute left-0 top-0 flex h-14 w-14 items-center justify-center rounded-full border-2 border-green-500 bg-white'>
+							<img
+								src={job.logo}
+								alt=''
+								className='h-10 w-10 object-contain'
+							/>
+						</span>
+						<h3 className='text-lg sm:text-xl font-semibold leading-6 tracking-tight text-green-500'>
 							{job.position}
 						</h3>
 						<p className='mt-1 text-sm text-slate-400'>
